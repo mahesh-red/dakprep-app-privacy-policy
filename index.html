@@ -1,98 +1,193 @@
-# Privacy Policy for DakPrep
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DakPrep – Privacy Policy</title>
+<meta name="description" content="Privacy policy of DakPrep, an Android app for India Post departmental exam mock tests.">
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --text: #1d2733;
+    --muted: #5a6675;
+    --primary: #1f5a8c;
+    --line: #dde3ea;
+    --note-bg: #fff6e0;
+    --note-line: #f2b233;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10161d;
+      --card: #18212b;
+      --text: #e4e9ef;
+      --muted: #a3afbd;
+      --primary: #9ccbf2;
+      --line: #2a3542;
+      --note-bg: #2e2412;
+      --note-line: #b8862a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  }
+  header {
+    background: #1f5a8c;
+    color: #fff;
+    padding: 40px 16px 32px;
+  }
+  header .wrap { max-width: 760px; margin: 0 auto; }
+  header .app { font-size: 15px; font-weight: 600; letter-spacing: .04em; opacity: .85; margin: 0 0 4px; }
+  header h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+  header .date { margin: 0; opacity: .85; font-size: 15px; }
+  main {
+    max-width: 760px;
+    margin: -16px auto 40px;
+    padding: 28px 20px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  @media (max-width: 800px) {
+    main { margin: 0; border-radius: 0; border-left: 0; border-right: 0; padding: 24px 16px; }
+  }
+  h2 {
+    font-size: 21px;
+    line-height: 1.3;
+    color: var(--primary);
+    margin: 36px 0 10px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+  h2:first-of-type { margin-top: 24px; }
+  h3 { font-size: 17px; margin: 24px 0 6px; }
+  p, ul { margin: 0 0 14px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  a { color: var(--primary); overflow-wrap: anywhere; }
+  .note {
+    background: var(--note-bg);
+    border-left: 4px solid var(--note-line);
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin: 0 0 16px;
+  }
+  .summary {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px 18px 4px;
+    margin: 20px 0 0;
+  }
+  .summary h2 { border: 0; padding: 0; margin: 0 0 8px; }
+  .path { font-weight: 600; white-space: nowrap; }
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 0 16px 32px; }
+</style>
+</head>
+<body>
 
-**Effective date:** 22-12-2026
+<header>
+  <div class="wrap">
+    <p class="app">DakPrep</p>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective date: 22 December 2026</p>
+  </div>
+</header>
 
-DakPrep ("the app") is an Android app for mock tests made from previous papers of India Post departmental exams. In this policy, "we" and "us" mean the developer of the app. The app is available only in India.
+<main>
+  <p>DakPrep (“the app”) is an Android app for mock tests made from previous papers of India Post departmental exams. In this policy, “we” and “us” mean the developer of the app. The app is available only in India.</p>
 
-DakPrep is not an official app. It is not connected to, approved by or run by India Post, the Department of Posts or the Government of India.
+  <p class="note">DakPrep is not an official app. It is not connected to, approved by or run by India Post, the Department of Posts or the Government of India.</p>
 
-This policy explains what information the app uses, why, and what choices you have.
+  <p>This policy explains what information the app uses, why, and what choices you have.</p>
 
-## Summary
+  <section class="summary">
+    <h2>Summary</h2>
+    <ul>
+      <li>You do not need an account. The app never asks for your name, phone number or email address.</li>
+      <li>Your test answers, scores and attempt history stay on your phone.</li>
+      <li>If you report a problem with a question, the report and any photo you add are sent to us.</li>
+      <li>The app shows ads from Google AdMob. AdMob may use your device’s advertising ID.</li>
+    </ul>
+  </section>
 
-- You do not need an account. The app never asks for your name, phone number or email address.
-- Your test answers, scores and attempt history stay on your phone.
-- If you report a problem with a question, the report and any photo you add are sent to us.
-- The app shows ads from Google AdMob. AdMob may use your device's advertising ID.
+  <h2>Information stored only on your phone</h2>
+  <p>Your test answers, scores and attempt history are saved only on your phone. We do not receive them. If Android backup is on for your phone, Android may include this data in your Google backup. Google handles that backup under its own privacy policy.</p>
+  <p>When you uninstall the app or clear its data, this information is deleted from your phone.</p>
 
-## Information stored only on your phone
+  <h2>Information the app sends</h2>
 
-Your test answers, scores and attempt history are saved only on your phone. We do not receive them. If Android backup is on for your phone, Android may include this data in your Google backup. Google handles that backup under its own privacy policy.
+  <h3>1. Anonymous app ID (Firebase Authentication)</h3>
+  <p>When the app goes online, it signs in to Google Firebase anonymously. Firebase gives the app a random ID. This ID is not linked to your name, phone number, email or Google account. The app uses it to:</p>
+  <ul>
+    <li>download new and corrected question papers, and</li>
+    <li>limit each installation to ten problem reports a day.</li>
+  </ul>
 
-When you uninstall the app or clear its data, this information is deleted from your phone.
+  <h3>2. App check (Firebase App Check and Google Play Integrity)</h3>
+  <p>To stop fake copies of the app from reading the question papers, Firebase App Check uses Google Play Integrity to confirm that requests come from the real app installed from Google Play. Google may process information about your device and app installation for this purpose.</p>
 
-## Information the app sends
+  <h3>3. Problem reports (only when you send one)</h3>
+  <p>After you submit a test, you can tap “Report a problem” on a question. A report contains:</p>
+  <ul>
+    <li>the paper and question number,</li>
+    <li>the type of problem you choose,</li>
+    <li>the text you write (up to 500 characters),</li>
+    <li>one photo, if you choose to add one,</li>
+    <li>the time the report was sent, and</li>
+    <li>the anonymous app ID described above.</li>
+  </ul>
+  <p>Before a photo is sent, the app makes it smaller and saves it again as a new JPEG. This removes hidden photo information such as location and camera details. Please do not include personal information, or photos of people or documents, in your report.</p>
+  <p>We use reports only to correct questions and answers. Reports are stored in Google Cloud Firestore and can be read only by us. We delete reports after we have reviewed them.</p>
+  <p>Sending a report is optional. The app works fully without it.</p>
 
-### 1. Anonymous app ID (Firebase Authentication)
+  <h3>4. Ads (Google AdMob)</h3>
+  <p>The app shows ads from Google AdMob, including banner ads, native ads, full-screen ads, and rewarded ads you can watch to start more tests in a day. To show and measure ads and to prevent fraud, AdMob may collect:</p>
+  <ul>
+    <li>your device’s advertising ID,</li>
+    <li>your approximate location, based on your IP address,</li>
+    <li>device and app information, such as phone model, Android version and language, and</li>
+    <li>information about how you interact with the ads.</li>
+  </ul>
+  <p>Google may use this information to show ads based on your interests. You can reset your advertising ID or opt out of personalised ads in your phone’s settings: <span class="path">Settings &gt; Google &gt; Ads</span> (the name may differ on some phones). Where the law requires it, the app asks for your consent before it shows ads, and you can change your choice later from the app.</p>
+  <p>How Google uses this information:</p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
+  </ul>
 
-When the app goes online, it signs in to Google Firebase anonymously. Firebase gives the app a random ID. This ID is not linked to your name, phone number, email or Google account. The app uses it to:
+  <h2>Information we do not collect</h2>
+  <p>The app does not collect your name, phone number, email address, contacts, precise location, SMS or call logs. It does not ask for permission to use your camera, microphone or location. When you add a photo to a report, Android’s own photo picker lets you choose one picture, and the app can read only that picture.</p>
 
-- download new and corrected question papers, and
-- limit each installation to ten problem reports a day.
+  <h2>Sharing</h2>
+  <p>We do not sell your information. We share information only with the services listed above (Google Firebase and Google AdMob), which process it to run the app, or when the law requires it.</p>
 
-### 2. App check (Firebase App Check and Google Play Integrity)
+  <h2>Security</h2>
+  <p>Information is sent over encrypted connections (HTTPS). Problem reports can be read only by us.</p>
 
-To stop fake copies of the app from reading the question papers, Firebase App Check uses Google Play Integrity to confirm that requests come from the real app installed from Google Play. Google may process information about your device and app installation for this purpose.
+  <h2>Children</h2>
+  <p>The app is made for adult India Post employees preparing for departmental exams. It is not meant for children under 18, and we do not knowingly collect information from children.</p>
 
-### 3. Problem reports (only when you send one)
+  <h2>Your choices and rights</h2>
+  <ul>
+    <li><strong>Delete data on your phone:</strong> uninstall the app, or clear its data in your phone’s settings.</li>
+    <li><strong>Ads:</strong> reset your advertising ID or turn off personalised ads in your phone’s settings.</li>
+    <li><strong>Problem reports:</strong> we cannot link a report to you by name. If you want a report you sent to be deleted, write to us with the paper, question number and date, and we will delete it.</li>
+  </ul>
+  <p>Under the Digital Personal Data Protection Act, 2023, you may ask us about your personal data, ask us to correct or delete it, or raise a complaint. Write to the contact address below.</p>
 
-After you submit a test, you can tap "Report a problem" on a question. A report contains:
+  <h2>Changes to this policy</h2>
+  <p>If we change this policy, we will update this page and the effective date at the top.</p>
 
-- the paper and question number,
-- the type of problem you choose,
-- the text you write (up to 500 characters),
-- one photo, if you choose to add one,
-- the time the report was sent, and
-- the anonymous app ID described above.
+  <h2>Contact</h2>
+  <p>If you have questions about this policy or your data, email us at <a href="mailto:mchtech91@gmail.com">mchtech91@gmail.com</a>.</p>
+</main>
 
-Before a photo is sent, the app makes it smaller and saves it again as a new JPEG. This removes hidden photo information such as location and camera details. Please do not include personal information, or photos of people or documents, in your report.
+<footer>DakPrep · Privacy Policy</footer>
 
-We use reports only to correct questions and answers. Reports are stored in Google Cloud Firestore and can be read only by us. We delete reports after we have reviewed them.
-
-Sending a report is optional. The app works fully without it.
-
-### 4. Ads (Google AdMob)
-
-The app shows ads from Google AdMob, including banner ads, native ads, full-screen ads, and rewarded ads you can watch to start more tests in a day. To show and measure ads and to prevent fraud, AdMob may collect:
-
-- your device's advertising ID,
-- your approximate location, based on your IP address,
-- device and app information, such as phone model, Android version and language, and
-- information about how you interact with the ads.
-
-Google may use this information to show ads based on your interests. You can reset your advertising ID or opt out of personalised ads in your phone's settings: **Settings > Google > Ads** (the name may differ on some phones). Where the law requires it, the app asks for your consent before it shows ads, and you can change your choice later from the app.
-
-Google's privacy policy explains how Google uses this information: https://policies.google.com/privacy
-How Google uses information from apps that use its services: https://policies.google.com/technologies/partner-sites
-
-## Information we do not collect
-
-The app does not collect your name, phone number, email address, contacts, precise location, SMS or call logs. It does not ask for permission to use your camera, microphone or location. When you add a photo to a report, Android's own photo picker lets you choose one picture, and the app can read only that picture.
-
-## Sharing
-
-We do not sell your information. We share information only with the services listed above (Google Firebase and Google AdMob), which process it to run the app, or when the law requires it.
-
-## Security
-
-Information is sent over encrypted connections (HTTPS). Problem reports can be read only by us.
-
-## Children
-
-The app is made for adult India Post employees preparing for departmental exams. It is not meant for children under 18, and we do not knowingly collect information from children.
-
-## Your choices and rights
-
-- **Delete data on your phone:** uninstall the app, or clear its data in your phone's settings.
-- **Ads:** reset your advertising ID or turn off personalised ads in your phone's settings.
-- **Problem reports:** we cannot link a report to you by name. If you want a report you sent to be deleted, write to us with the paper, question number and date, and we will delete it.
-
-Under the Digital Personal Data Protection Act, 2023, you may ask us about your personal data, ask us to correct or delete it, or raise a complaint. Write to the contact address below.
-
-## Changes to this policy
-
-If we change this policy, we will update this page and the effective date at the top.
-
-## Contact
-
-If you have questions about this policy or your data, email us at: mchtech91@gmail.com
+</body>
+</html>
